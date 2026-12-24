@@ -11,4 +11,8 @@ public class Block3CommandLineRunnerApplication {
         SpringApplication.run(Block3CommandLineRunnerApplication.class, args);
     }
 
+    @PostConstruct
+    public void init(){
+        System.out.println("Hola desde la clase inicial");
+    }
 }
